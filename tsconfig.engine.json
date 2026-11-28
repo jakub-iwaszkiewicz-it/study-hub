@@ -1,0 +1,1 @@
+{"compilerOptions":{"target":"ES2022","module":"commonjs","moduleResolution":"node","strict":true,"esModuleInterop":true,"skipLibCheck":true,"noEmit":true,"lib":["ES2022","DOM"]},"include":["lib/types.ts","lib/curriculum.ts","lib/question-bank.ts","lib/study-engine.ts","lib/storage.ts","lib/zip-importer.ts"]}
