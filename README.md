@@ -8,10 +8,10 @@ Independent Polish-language educational prototype, adapted from an AI-assisted G
 
 ## Local usage
 
-Node.js 22 and npm are recommended. A complete dependency installation needs network access. A lockfile could not be generated in the offline validation environment; use `npm install` and review the generated lockfile before deployment.
+Node.js 22 and npm are recommended. A complete dependency installation needs network access. The committed lockfile passed clean installation on macOS with Node.js 24.21.0 and npm 11.19.0.
 
 ```bash
-npm install
+npm ci
 npm test
 npm run typecheck
 npm run build
@@ -31,6 +31,6 @@ Open http://127.0.0.1:3000. To load the example notes use the built-in demonstra
 
 ## Validation and limitations
 
-See [validation](docs/validation.md), [architecture](docs/architecture.md) and [security](SECURITY.md). The domain tests are not an end-to-end browser test. Full build and dependency resolution remain unverified. Java console exercises are assessed against expected output, not executed by this application. Rubrics, where used in future extensions, are heuristic, not compilation results. Study readiness is a local learning indicator, not a validated educational assessment. Per-question duration in timed simulations is not measured (stored as zero); timing analytics may include that sentinel. Local progress is editable and not suitable for certification. Some interface paths remain untested.
+See [validation](docs/validation.md), [architecture](docs/architecture.md) and [security](SECURITY.md). The domain tests are not an end-to-end browser test. 20/20 tests, full type checking and production build passed on macOS; full and production npm audits reported zero known vulnerabilities. Java console exercises are assessed against expected output, not executed by this application. Rubrics, where used in future extensions, are heuristic, not compilation results. Study readiness is a local learning indicator, not a validated educational assessment. Per-question duration in timed simulations is not measured (stored as zero); timing analytics may include that sentinel. Local progress is editable and not suitable for certification. Some interface paths remain untested.
 
 Substantial AI assistance was used in original development and refactoring. No blanket license for external components is asserted. See [JAKEN STUDIO](https://github.com/jakub-iwaszkiewicz-it/jaken-studio).
